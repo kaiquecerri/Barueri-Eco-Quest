@@ -1,75 +1,76 @@
 # 🌱 Barueri Eco Quest
 
-**Barueri Eco Quest** é um jogo educativo focado em conscientização ambiental, onde o jogador limpa a cidade derrotando inimigos que representam o lixo e a poluição.
+**Barueri Eco Quest** is an educational game focused on environmental awareness, where the player cleans the city by defeating enemies that represent trash and pollution.
 
-O objetivo principal é eliminar os inimigos espalhados pelo mapa para recuperar áreas da cidade e deixá-la limpa.
-
----
-
-## 🎮 Sobre o jogo
-
-* Estilo: Plataforma
-* Objetivo: Limpar a cidade derrotando inimigos (lixo/poluição)
-* Tema: Meio ambiente, reciclagem e sustentabilidade
+The main objective is to eliminate enemies spread across the map to restore areas of the city and make it clean again.
 
 ---
 
-## 🕹️ Como jogar
+## 🎮 About the game
 
-* Controle o personagem
-* Ande pela cidade
-* Derrote os inimigos que representam o lixo
-* Colete as chaves e derrote os bosses para passar de fase
-
----
-
-## 🧠 Objetivo educacional
-
-O jogo busca incentivar:
-
-* Consciência ambiental
-* Preservação da natureza
-* Responsabilidade ecológica
+* Genre: Platformer
+* Objective: Clean the city by defeating enemies (trash/pollution)
+* Theme: Environment, recycling, and sustainability
 
 ---
 
-## 🛠️ Tecnologias usadas
+## 🕹️ How to play
 
-* Linguagem: GML
+* Control the character
+* Move around the city
+* Defeat enemies that represent trash
+* Collect keys and defeat bosses to progress to the next level
+
+---
+
+## 🧠 Educational purpose
+
+The game aims to promote:
+
+* Environmental awareness
+* Nature preservation
+* Ecological responsibility
+
+---
+
+## 🛠️ Technologies used
+
+* Language: GML
 * Engine/Framework: GameMaker (2025)
-* Plataforma: PC (Windows)
+* Platform: PC (Windows)
 
 ---
 
-## ▶️ Como executar o jogo
+## ▶️ How to run the game
 
-*este jogo é apenas um protótipo, então é necessário a engine baixada para rodar.*
+*This game is just a prototype, so the engine is required to run it.*
+
 ```bash
-# Clone o repositório
-git clone https://github.com/seu-usuario/barueri-eco-quest.git
+# Clone the repository
+git clone https://github.com/your-username/barueri-eco-quest.git
 
-# Entre na pasta
+# Enter the folder
 cd barueri-eco-quest
 
-# Abra o arquivo do projeto
+# Open the project file
 Barueri.yyp
 
-# Rode o preview
-F5 ou F6 (para debug)
+# Run preview
+F5 or F6 (debug)
 ```
 
 ---
 
-## 📄 Licença
+## 📄 License
 
-Este projeto é de uso educacional.
-
----
-
-## 👤 Autor
-
-Desenvolvido por **Kaique, João Victor, Hiannah e Manuella** na **Secretária de Inovação de Barueri** (Projeto interno)
+This project is for educational purposes.
 
 ---
 
-🌍 *Barueri Eco Quest: jogar, aprender e cuidar do planeta!*
+## 👤 Author
+
+Developed by **Kaique, João Victor, Hiannah, and Manuella** at the **Barueri Innovation Department** (internal project)
+
+---
+
+🌍 *Barueri Eco Quest: play, learn, and take care of the planet!*
