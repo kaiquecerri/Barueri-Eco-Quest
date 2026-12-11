@@ -6,6 +6,21 @@
 
 > Desenvolvido originalmente no Departamento de Inovação de Barueri. Ele nunca chegou a ser lançado lá, e hoje o projeto vive aqui como um projeto pessoal. A interface e os textos do jogo são em português.
 
+![Menu principal](docs/screenshots/01-menu.png)
+
+| Quadrinhos da intro | Fase 1 |
+|---|---|
+| ![Quadrinhos da intro](docs/screenshots/02-intro-comic.png) | ![Fase 1](docs/screenshots/03-level1-punch.png) |
+| **Fase 2** | **Fase 3** |
+| ![Fase 2](docs/screenshots/05-level2.png) | ![Fase 3](docs/screenshots/06-level3.png) |
+
+## ⬇️ Baixe e jogue
+
+Não precisa instalar nada (Windows):
+
+1. Abra a [última release](https://github.com/kaiquecerri/Barueri-Eco-Quest/releases/latest) e baixe o `Barueri-Eco-Quest-windows.zip`.
+2. Extraia o zip e execute o `Barueri.exe`.
+
 ## 🎮 Sobre o jogo
 
 - **Gênero:** plataforma 2D
@@ -33,9 +48,9 @@ O jogo busca promover a consciência ambiental, a preservação da natureza e a 
 - **Engine:** GameMaker (formato de projeto de 2025)
 - **Plataforma:** PC (Windows)
 
-## ▶️ Rodando o jogo
+## ▶️ Rodando a partir do código
 
-Ainda não há um build pronto, então o jogo roda a partir do editor do GameMaker:
+Para rodar ou modificar o projeto, use o editor do GameMaker:
 
 1. Instale o [GameMaker](https://gamemaker.io/).
 2. Clone o repositório:

@@ -6,6 +6,21 @@
 
 > Originally developed at the Barueri Innovation Department. It was never released there, and the project now lives here as a personal project. The interface and in-game text are in Portuguese.
 
+![Main menu](docs/screenshots/01-menu.png)
+
+| Intro comic | Level 1 |
+|---|---|
+| ![Intro comic](docs/screenshots/02-intro-comic.png) | ![Level 1](docs/screenshots/03-level1-punch.png) |
+| **Level 2** | **Level 3** |
+| ![Level 2](docs/screenshots/05-level2.png) | ![Level 3](docs/screenshots/06-level3.png) |
+
+## ⬇️ Download and play
+
+No installation needed (Windows):
+
+1. Go to the [latest release](https://github.com/kaiquecerri/Barueri-Eco-Quest/releases/latest) and download `Barueri-Eco-Quest-windows.zip`.
+2. Extract the zip and run `Barueri.exe`.
+
 ## 🎮 About the game
 
 - **Genre:** 2D platformer
@@ -33,9 +48,9 @@ The game aims to promote environmental awareness, nature preservation and ecolog
 - **Engine:** GameMaker (2025 project format)
 - **Platform:** PC (Windows)
 
-## ▶️ Running the game
+## ▶️ Running from source
 
-There is no packaged build yet, so the game runs from the GameMaker editor:
+To run or modify the project, use the GameMaker editor:
 
 1. Install [GameMaker](https://gamemaker.io/).
 2. Clone the repository:
