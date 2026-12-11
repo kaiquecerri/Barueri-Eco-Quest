@@ -14,6 +14,7 @@ function config_load(){
 		global.fullscreen = false
 		global.sound = 0.5
 		global.music = 0.5
+		global.actual_level = 0
 		global.coins = 0
 	}
 	
