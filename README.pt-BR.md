@@ -14,6 +14,10 @@
 | **Fase 2** | **Fase 3** |
 | ![Fase 2](docs/screenshots/05-level2.png) | ![Fase 3](docs/screenshots/06-level3.png) |
 
+| Chefe 1: caminhão de lixo | Chefe 2: rato gigante | Chefe 3: monstro de lixo |
+|---|---|---|
+| ![Chefe 1](docs/screenshots/07-boss1-garbage-truck.png) | ![Chefe 2](docs/screenshots/08-boss2-rat.png) | ![Chefe 3](docs/screenshots/09-boss3-trash-monster.png) |
+
 ## ⬇️ Baixe e jogue
 
 Não precisa instalar nada (Windows):

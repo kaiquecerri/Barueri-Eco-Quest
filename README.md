@@ -14,6 +14,10 @@
 | **Level 2** | **Level 3** |
 | ![Level 2](docs/screenshots/05-level2.png) | ![Level 3](docs/screenshots/06-level3.png) |
 
+| Boss 1: garbage truck | Boss 2: giant rat | Boss 3: trash monster |
+|---|---|---|
+| ![Boss 1](docs/screenshots/07-boss1-garbage-truck.png) | ![Boss 2](docs/screenshots/08-boss2-rat.png) | ![Boss 3](docs/screenshots/09-boss3-trash-monster.png) |
+
 ## ⬇️ Download and play
 
 No installation needed (Windows):
