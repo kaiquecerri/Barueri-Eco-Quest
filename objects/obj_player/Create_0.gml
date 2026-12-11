@@ -1,3 +1,10 @@
+// The HUD (obj_gui) can spawn a player before the one placed in the room is created,
+// which left two players on screen. Keep only the first one.
+if instance_number(obj_player) > 1 {
+	instance_destroy()
+	exit
+}
+
 randomize()
 
 level_coins = 0
