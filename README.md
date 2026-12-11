@@ -1,75 +1,84 @@
+[🇧🇷 Português](README.pt-BR.md) · 🇺🇸 English
+
 # 🌱 Barueri Eco Quest
 
-**Barueri Eco Quest** is an educational game focused on environmental awareness, where the player cleans the city by defeating enemies that represent trash and pollution.
+**Barueri Eco Quest** is a 2D platformer about environmental awareness. The player cleans the city by defeating enemies that represent trash and pollution, beating a boss at the end of each level.
 
-The main objective is to eliminate enemies spread across the map to restore areas of the city and make it clean again.
-
----
+> Originally developed at the Barueri Innovation Department. It was never released there, and the project now lives here as a personal project. The interface and in-game text are in Portuguese.
 
 ## 🎮 About the game
 
-* Genre: Platformer
-* Objective: Clean the city by defeating enemies (trash/pollution)
-* Theme: Environment, recycling, and sustainability
+- **Genre:** 2D platformer
+- **Goal:** clean the city by defeating enemies (trash and pollution), collect keys and defeat the bosses to move to the next level
+- **Theme:** environment, recycling and sustainability
+- **Content:** menu, comic-style intro, 3 levels, 3 boss fights, game over and credits screens, and a settings screen (sound, music, fullscreen) whose values are saved to a file
 
----
+## 🕹️ Controls
 
-## 🕹️ How to play
-
-* Control the character
-* Move around the city
-* Defeat enemies that represent trash
-* Collect keys and defeat bosses to progress to the next level
-
----
+| Key | Action |
+|---|---|
+| `A` / `D` | move left / right |
+| `Space` | jump |
+| `K` | punch |
+| `Shift` | dash |
+| `Esc` | back to the main menu |
 
 ## 🧠 Educational purpose
 
-The game aims to promote:
+The game aims to promote environmental awareness, nature preservation and ecological responsibility.
 
-* Environmental awareness
-* Nature preservation
-* Ecological responsibility
+## 🛠️ Technologies
 
----
+- **Language:** GML (GameMaker Language)
+- **Engine:** GameMaker (2025 project format)
+- **Platform:** PC (Windows)
 
-## 🛠️ Technologies used
+## ▶️ Running the game
 
-* Language: GML
-* Engine/Framework: GameMaker (2025)
-* Platform: PC (Windows)
+There is no packaged build yet, so the game runs from the GameMaker editor:
 
----
+1. Install [GameMaker](https://gamemaker.io/).
+2. Clone the repository:
 
-## ▶️ How to run the game
+   ```powershell
+   git clone https://github.com/kaiquecerri/Barueri-Eco-Quest.git
+   ```
 
-*This game is just a prototype, so the engine is required to run it.*
+3. Open `Barueri.yyp` in GameMaker.
+4. Press `F5` to run (or `F6` to run in debug mode).
 
-```bash
-# Clone the repository
-git clone https://github.com/your-username/barueri-eco-quest.git
+## 📂 Project structure
 
-# Enter the folder
-cd barueri-eco-quest
-
-# Open the project file
-Barueri.yyp
-
-# Run preview
-F5 or F6 (debug)
+```text
+Barueri.yyp   project file
+objects/      game objects: player, enemies, bosses, UI, global controller
+rooms/        menu, comics, 3 levels, 3 boss rooms, game over, credits
+sprites/      sprites and animations
+sounds/       music and sound effects
+tilesets/     level tilesets
+scripts/      shared scripts (settings and progress save/load)
+fonts/        fonts
+options/      per-platform export options
 ```
 
----
+## 🎵 Credits and assets
+
+Gameplay, art and level design by the development team (see below). Some assets come from third parties, and this section is being completed as their sources are confirmed.
+
+**Music**
+
+- *Battle 2*, *Decisive Battle 1 - Don't Be Afraid* and *Never Give Up* by **xDeviruchi** (Marllon Silva), from the [16-Bit Fantasy & Adventure Music Pack](https://xdeviruchi.itch.io/16-bit-fantasy-adventure-music-pack).
+- *Ooh! a Fly, wait... It isn't* and *No Muscle No Problem* by **Pix**. Source and license still to be confirmed.
+
+Sound effects and the remaining music and graphics: sources still to be documented.
 
 ## 📄 License
 
-This project is for educational purposes.
+Not defined yet. Third-party assets keep their own licenses.
 
----
+## 👤 Authors
 
-## 👤 Author
-
-Developed by **Kaique, João Victor, Hiannah, and Manuella** at the **Barueri Innovation Department** (internal project)
+**Kaique, João Victor, Hiannah and Manuella**, at the Barueri Innovation Department.
 
 ---
 
